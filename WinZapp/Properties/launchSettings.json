@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WinZapp (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "WinZapp (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
